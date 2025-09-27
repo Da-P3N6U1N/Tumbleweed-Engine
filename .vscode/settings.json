@@ -1,0 +1,12 @@
+{
+    "files.associations": {
+        "tw_texture.h": "c",
+        "sdl.h": "c",
+        "sdl_image.h": "c",
+        "tw_input.h": "c",
+        "tw_camera.h": "c",
+        "tw_constants.h": "c",
+        "tw_sdl.h": "c",
+        "tw_window.h": "c"
+    }
+}
